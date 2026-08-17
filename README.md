@@ -179,3 +179,5 @@ supabase/
 - Double-check `VITE_JT_WHATSAPP_NUMBER` has no leading `+` or spaces.
 - Consider adding a Storage upload size limit in Supabase (**Storage → property-media →
   Configuration**) so a large video upload from a phone doesn't consume your plan's quota.
+#   j t - p r o p e r t y - r e n t a l s 1  
+ 
