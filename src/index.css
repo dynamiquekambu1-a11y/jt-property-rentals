@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #08213e;
+}
+
+.font-display {
+  font-family: 'Sora', sans-serif;
+}
+
+.font-mono-brand {
+  font-family: 'Space Mono', monospace;
+}
+
+/* line-clamp utility fallback (Tailwind v3 needs no plugin for this in v3.3+) */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
